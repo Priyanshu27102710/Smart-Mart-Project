@@ -1,0 +1,109 @@
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+
+header {
+  width: 80%;
+  height: 150px;
+  background-color: aliceblue;
+  margin: 0 155px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.title-text {
+  padding: 40px 40px;
+  line-height: 25px;
+}
+
+.title-text h3 {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+.title-text p {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+
+.title-text a {
+  text-decoration: none;
+  border: 2px solid black;
+  background-color: white;
+  padding: 5px 10px;
+  border-radius: 10px;
+  color: black;
+  line-height: 50px;
+}
+
+.title-img img {
+  width: 150px;
+  margin: 10px 30px;
+  border-radius: 10px;
+}
+
+.product-found {
+  margin: 50px 150px;
+  display: flex;
+  justify-content: space-between;
+}
+
+select {
+  padding: 7px 30px 10px;
+  border: 1px solid;
+  border-radius: 5px;
+  margin: 0px 5px;
+}
+
+#main {
+  margin: 50px 150px;
+  display: flex;
+  justify-content: space-around;
+}
+
+.box {
+  border: 2px solid rgb(127, 127, 127);
+  width: 280px;
+  height: 400px;
+  border-radius: 10px;
+}
+
+.item-img img {
+  width: 200px;
+  margin: 40px 35px;
+}
+
+.item-text {
+  margin: 0px 20px;
+  line-height: 25px;
+}
+
+.item-text p {
+  font-size: 12px;
+  line-height: 15px;
+}
+
+.item-text b {
+  font-size: 20px;
+}
+
+.fa-star {
+  font-size: 10px;
+  color: rgb(246, 200, 37);
+  line-height: 30px;
+}
+
+.plu {
+  padding: 5px 10px;
+  background-color: rgb(16, 186, 39);
+  color: white;
+  border-radius: 5px;
+  margin-left: 130px;
+  text-decoration: none;
+}
+
+#new-main {
+  margin: 50px 160px;
+  display: flex;
+  gap: 20px;
+}
