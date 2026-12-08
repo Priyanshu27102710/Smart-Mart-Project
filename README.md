@@ -1,6 +1,6 @@
 # E-Grocery Super Market
 
-live-URL : smart-mart-project2710.netlify.app
+live-URL : https://smart-mart-project2710.netlify.app/
 
 ## Project Overview
 E-Grocery Super Market is a front-end grocery shopping website created using HTML and CSS. It displays grocery and snack products in a simple product-listing layout. Users can view product images, names, ratings, prices, and Add buttons.
